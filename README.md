@@ -1,6 +1,6 @@
-# 👋 Hi, I'm DeepX
+# 👋 Hi, I'm Abderrahmane
 
-💼 **Freelance Web Developer** | Backend-Focused Engineer  
+💼 **Freelance Web Developer** | Backend-Focused Developer  
 🌍 Helping clients build **fast, scalable, and reliable web applications**
 
 ---
